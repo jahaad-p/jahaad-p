@@ -1,16 +1,18 @@
-## Hi there 👋
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&pause=1200&color=6A5ACD&center=true&vCenter=true&width=700&lines=CS+Student;Builder"
+    alt="Jahaad Petty banner"
+  />
+</p>
 
-<!--
-**jahaad-p/jahaad-p** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+I’m Jahaad, a computer science student focused on tech, finance, and creating useful tools.
 
-Here are some ideas to get you started:
+## What I’m Into
+- Software projects
+- Business ideas
+- Personal finance
+- Learning and building every week
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contact
+**Email:** pe.solutions.partners@gmail.com
